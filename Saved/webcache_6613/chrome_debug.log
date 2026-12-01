@@ -1,0 +1,2 @@
+[294720:294720:1201/164443.797628:WARNING:sandbox_linux.cc(430)] InitializeSandbox() called with multiple threads in process gpu-process.
+[294750:294750:1201/164450.866964:WARNING:frame_impl.cc(430)] SendProcessMessage sent to detached frame 5-3BE07C7ED277B3D4E8E602D7EE24D97B will be ignored
